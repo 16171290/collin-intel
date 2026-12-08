@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-07T20:27:18.340330+00:00",
+  "fetched_at": "2026-12-08T19:16:35.331220+00:00",
   "source": "Collin County Clerk / Collin CAD",
   "date_range": {
-    "from": "11/30/2026",
-    "to": "12/7/2026"
+    "from": "12/1/2026",
+    "to": "12/8/2026"
   },
-  "total": 20,
-  "actionable": 20,
-  "with_address": 20,
+  "total": 21,
+  "actionable": 21,
+  "with_address": 21,
   "long_term": 1,
   "records": [
     {
@@ -200,6 +200,40 @@
       "mail_city": "MELISSA",
       "mail_state": "TX",
       "mail_zip": "75454",
+      "year_built": "",
+      "sqft": "",
+      "market_value": "",
+      "deed_year": "",
+      "long_term_owner": false,
+      "sale_date": "01/05/2027",
+      "source": "Collin County Foreclosure Notices Portal",
+      "clerk_url": "https://apps2.collincountytx.gov/ForeclosureNotices",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 80
+    },
+    {
+      "doc_num": "FCL-3624_RIDGE_LILY_LN-12082026",
+      "doc_type": "NOTICE OF TRUSTEE SALE",
+      "filed": "12/08/2026",
+      "cat": "NOFC",
+      "cat_label": "Notice of Foreclosure",
+      "owner": "",
+      "grantee": "",
+      "homeowner_name": "",
+      "not_actionable": false,
+      "amount": "",
+      "legal": "",
+      "prop_address": "3624 RIDGE LILY LN",
+      "prop_city": "MCKINNEY",
+      "prop_state": "TX",
+      "prop_zip": "75071",
+      "mail_address": "3624 RIDGE LILY LN",
+      "mail_city": "MCKINNEY",
+      "mail_state": "TX",
+      "mail_zip": "75071",
       "year_built": "",
       "sqft": "",
       "market_value": "",
