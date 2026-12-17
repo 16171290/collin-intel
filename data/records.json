@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-16T17:54:07.372215+00:00",
+  "fetched_at": "2026-12-17T13:57:32.543360+00:00",
   "source": "Collin County Clerk / Collin CAD",
   "date_range": {
-    "from": "12/9/2026",
-    "to": "12/16/2026"
+    "from": "12/10/2026",
+    "to": "12/17/2026"
   },
   "total": 42,
   "actionable": 42,
@@ -654,7 +654,7 @@
       "market_value": "",
       "deed_year": "",
       "long_term_owner": false,
-      "sale_date": "12/11/2026",
+      "sale_date": "01/05/2027",
       "source": "Collin County Foreclosure Notices Portal",
       "clerk_url": "https://apps2.collincountytx.gov/ForeclosureNotices",
       "flags": [
