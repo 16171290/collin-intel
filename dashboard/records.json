@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-27T14:19:28.291968+00:00",
+  "fetched_at": "2026-12-28T17:36:24.007402+00:00",
   "source": "Collin County Clerk / Collin CAD",
   "date_range": {
-    "from": "12/20/2026",
-    "to": "12/27/2026"
+    "from": "12/21/2026",
+    "to": "12/28/2026"
   },
-  "total": 10,
-  "actionable": 10,
-  "with_address": 10,
+  "total": 12,
+  "actionable": 12,
+  "with_address": 12,
   "long_term": 1,
   "records": [
     {
@@ -149,6 +149,40 @@
       "score": 80
     },
     {
+      "doc_num": "FCL-2200_EUTAW_SPGS-12282026",
+      "doc_type": "NOTICE OF TRUSTEE SALE",
+      "filed": "12/28/2026",
+      "cat": "NOFC",
+      "cat_label": "Notice of Foreclosure",
+      "owner": "DEVINEY WILLIS M VANESSA G &",
+      "grantee": "",
+      "homeowner_name": "DEVINEY WILLIS M VANESSA G &",
+      "not_actionable": false,
+      "amount": "",
+      "legal": "",
+      "prop_address": "2200 EUTAW SPGS",
+      "prop_city": "MCKINNEY",
+      "prop_state": "TX",
+      "prop_zip": "75070",
+      "mail_address": "2200 EUTAW SPGS",
+      "mail_city": "MCKINNEY",
+      "mail_state": "TX",
+      "mail_zip": "75070",
+      "year_built": "2006",
+      "sqft": "4191",
+      "market_value": "1032348",
+      "deed_year": "2006",
+      "long_term_owner": false,
+      "sale_date": "02/02/2027",
+      "source": "Collin County Foreclosure Notices Portal",
+      "clerk_url": "https://apps2.collincountytx.gov/ForeclosureNotices",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 80
+    },
+    {
       "doc_num": "FCL-311_CULTIVATOR_CT-12222026",
       "doc_type": "NOTICE OF TRUSTEE SALE",
       "filed": "12/22/2026",
@@ -282,6 +316,41 @@
       "flags": [
         "Pre-foreclosure",
         "New this week"
+      ],
+      "score": 80
+    },
+    {
+      "doc_num": "FCL-5512_ROLAND_DR-12282026",
+      "doc_type": "NOTICE OF TRUSTEE SALE",
+      "filed": "12/28/2026",
+      "cat": "NOFC",
+      "cat_label": "Notice of Foreclosure",
+      "owner": "FAN NANNAN SARAH",
+      "grantee": "",
+      "homeowner_name": "FAN NANNAN SARAH",
+      "not_actionable": false,
+      "amount": "",
+      "legal": "",
+      "prop_address": "5512 ROLAND DR",
+      "prop_city": "PLANO",
+      "prop_state": "TX",
+      "prop_zip": "75093",
+      "mail_address": "5512 ROLAND DR",
+      "mail_city": "PLANO",
+      "mail_state": "TX",
+      "mail_zip": "75093",
+      "year_built": "1995",
+      "sqft": "4434",
+      "market_value": "1148579",
+      "deed_year": "2024",
+      "long_term_owner": false,
+      "sale_date": "02/02/2027",
+      "source": "Collin County Foreclosure Notices Portal",
+      "clerk_url": "https://apps2.collincountytx.gov/ForeclosureNotices",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week",
+        "Pre-2000 build"
       ],
       "score": 80
     },
