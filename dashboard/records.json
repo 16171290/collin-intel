@@ -1,15 +1,49 @@
 {
-  "fetched_at": "2026-12-31T15:10:37.078708+00:00",
+  "fetched_at": "2027-01-01T15:44:20.814663+00:00",
   "source": "Collin County Clerk / Collin CAD",
   "date_range": {
-    "from": "12/24/2026",
-    "to": "12/31/2026"
+    "from": "12/25/2026",
+    "to": "1/1/2027"
   },
-  "total": 22,
-  "actionable": 22,
-  "with_address": 22,
+  "total": 23,
+  "actionable": 23,
+  "with_address": 23,
   "long_term": 0,
   "records": [
+    {
+      "doc_num": "FCL-1041_CLIFF_CREEK_DR-12312026",
+      "doc_type": "NOTICE OF TRUSTEE SALE",
+      "filed": "12/31/2026",
+      "cat": "NOFC",
+      "cat_label": "Notice of Foreclosure",
+      "owner": "",
+      "grantee": "",
+      "homeowner_name": "",
+      "not_actionable": false,
+      "amount": "",
+      "legal": "",
+      "prop_address": "1041 CLIFF CREEK DR",
+      "prop_city": "PROSPER",
+      "prop_state": "TX",
+      "prop_zip": "75078",
+      "mail_address": "1041 CLIFF CREEK DR",
+      "mail_city": "PROSPER",
+      "mail_state": "TX",
+      "mail_zip": "75078",
+      "year_built": "",
+      "sqft": "",
+      "market_value": "",
+      "deed_year": "",
+      "long_term_owner": false,
+      "sale_date": "03/02/2027",
+      "source": "Collin County Foreclosure Notices Portal",
+      "clerk_url": "https://apps2.collincountytx.gov/ForeclosureNotices",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 80
+    },
     {
       "doc_num": "FCL-145_BRIAR_GROVE_DR-12292026",
       "doc_type": "NOTICE OF TRUSTEE SALE",
