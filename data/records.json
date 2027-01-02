@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2027-01-01T15:44:20.814663+00:00",
+  "fetched_at": "2027-01-02T14:22:58.412888+00:00",
   "source": "Collin County Clerk / Collin CAD",
   "date_range": {
-    "from": "12/25/2026",
-    "to": "1/1/2027"
+    "from": "12/26/2026",
+    "to": "1/2/2027"
   },
   "total": 23,
   "actionable": 23,
